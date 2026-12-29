@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ShieldCheck, Download, CheckCircle2 } from 'lucide-react';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from 'recharts';
-import { api } from '../../lib/api';
+import { api, downloadBookingsCsv } from '../../lib/api';
 import { useMehfil } from '../../context/MehfilContext';
 
 export const AdminConsole: React.FC = () => {
@@ -88,9 +88,9 @@ export const AdminConsole: React.FC = () => {
           <h1 className="text-2xl sm:text-3xl font-extrabold mt-0.5">Marketplace Operations & Revenue Engine</h1>
           <p className="text-xs text-white/75 mt-1">{m.note}</p>
         </div>
-        <a href="/api/admin/export/bookings.csv" className="px-4 py-2 rounded-full bg-white text-[#491039] text-xs font-bold inline-flex items-center gap-1.5">
+        <button onClick={() => downloadBookingsCsv()} className="px-4 py-2 rounded-full bg-white text-[#491039] text-xs font-bold inline-flex items-center gap-1.5">
           <Download className="w-3.5 h-3.5" /> Export CSV
-        </a>
+        </button>
       </div>
 
       <div className="flex gap-2 overflow-x-auto no-scrollbar">

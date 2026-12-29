@@ -8,6 +8,10 @@
   A full-stack celebration & experience marketplace for pre-wedding shoots, bachelor & bachelorette parties, private stays, curated trips, and multi-vendor event coordination across India.
 </p>
 
+<p align="center">
+  <a href="https://jayeshpariharr.github.io/mehfil/"><strong>Live Shareable Prototype →</strong></a>
+</p>
+
 ---
 
 > **Development / Demo Mode Notice**  
